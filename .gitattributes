@@ -1,2 +1,17 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+
+# Power BI files
+*.pbix binary
+*.pbit binary
+
+# Video files
+*.mp4 binary
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# Excel and CSV datasets
+*.xlsx binary
+*.xls binary
+*.csv text
